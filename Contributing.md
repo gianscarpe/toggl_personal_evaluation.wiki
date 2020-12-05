@@ -1,3 +1,0 @@
-# Start contributing!
-
-## Name convention
